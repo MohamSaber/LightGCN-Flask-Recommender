@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Model weights (Do NOT upload to Git)
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Datasets
+ml-latest-small/
+data/
+datasets/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Flask debug log
+*.log
